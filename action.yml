@@ -1,5 +1,5 @@
-name: DreamLake CI/CT evidence
-description: Save a job's outputs (videos, metrics, summaries) on its DreamLake CI/CT run page.
+name: DreamLake CI/CD evidence
+description: Save a job's outputs (videos, metrics, summaries) on its DreamLake CI/CD run page.
 author: DreamLake
 branding:
   icon: upload-cloud

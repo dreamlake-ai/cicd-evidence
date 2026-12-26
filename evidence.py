@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
-"""Save a job's outputs as DreamLake CI/CT evidence.
+"""Save a job's outputs as DreamLake CI/CD evidence.
 
     python3 evidence.py OUTPUT_DIR [--include GLOB ...] [--exclude GLOB ...]
 
-In a workflow, use it as an action: uses: dreamlake-ai/cict-evidence@v1.
+In a workflow, use it as an action: uses: dreamlake-ai/cicd-evidence@v1.
 
 Copies the matching files under OUTPUT_DIR into $DREAMLAKE_RUN_DIR (keeping
 their relative paths) and writes the evidence manifest, results.json, last.
 DreamLake then uploads exactly those files to the run's evidence Source, where
-the CI/CT run page lists and opens them.
+the CI/CD run page lists and opens them.
 
 - Your code keeps writing where it always did; nothing in it needs to know
   about DreamLake.

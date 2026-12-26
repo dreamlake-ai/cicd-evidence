@@ -1,14 +1,14 @@
-# DreamLake CI/CT evidence
+# DreamLake CI/CD evidence
 
 Keeps what a GitHub Actions job produced (videos, metrics, summaries) on the
-job's **DreamLake CI/CT** run page, when the job runs on a DreamLake GPU
+job's **DreamLake CI/CD** run page, when the job runs on a DreamLake GPU
 machine (`runs-on: blacksmith-4vcpu-gpu-rtx5090-ubuntu-2404`).
 
 ```yaml
     steps:
       - uses: actions/checkout@v4
       - run: python my_tests.py --out outputs        # your code, writing where it always does
-      - uses: dreamlake-ai/cict-evidence@v1           # keep outputs/, pass or fail
+      - uses: dreamlake-ai/cicd-evidence@v1           # keep outputs/, pass or fail
         if: always()
 ```
 
